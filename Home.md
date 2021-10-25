@@ -4,7 +4,7 @@ Welcome to the open-source schoolsoft-scraper wiki page! You can find the npm pa
 
 ## Methods, properties, and typedefs
 
-View the pages on the right for different public methods, properties, and typedefs.
+View the pages on the right for different public methods, properties, and typedefs. The instance of the SchoolSoft class is defined as `<SchoolSoft>` throughout the documentation.
 
 ## Questions, issues, bugs, or anything
 
