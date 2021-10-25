@@ -1,6 +1,6 @@
 # Public Methods
 
-Public methods which anyone can access.
+Public methods which anyone can access. ALl public methods are promises.
 
 ## Initialization
 
@@ -39,7 +39,7 @@ const school = new SchoolSoft('school');
 const school = new SchoolSoft('school', '/path/to/chromium-executable');
 ```
 
-## `<SchoolSoft>.login(username: string, password: string): Promise<string>`
+## `<SchoolSoft>.login(username: string, password: string)`
 
 Logs into SchoolSoft. This is required before fetching any data.
 
@@ -50,7 +50,7 @@ Logs into SchoolSoft. This is required before fetching any data.
 
 ### Response
 
-Returns a `Promise<string>`. Returns the redirected URL on success, throws an error on failure.
+Returns the redirected URL on success, throws an error on failure.
 
 ### Examples
 
@@ -60,7 +60,7 @@ school.login('sample', 'text')
 .catch(console.error);
 ```
 
-## `<SchoolSoft>.getLunchMenu(week?: number): Promise<LunchMenu>`
+## `<SchoolSoft>.getLunchMenu(week?: number)`
 
 Gets the lunch menu from SchoolSoft.
 
@@ -84,7 +84,7 @@ school.getLunchMenu(40/*between 1 and 52*/)
 .catch(console.error)
 ```
 
-## `<SchoolSoft>.getNews(): Promise<News>`
+## `<SchoolSoft>.getNews()`
 
 Gets the current news from SchoolSoft.
 
@@ -104,7 +104,7 @@ school.getNews()
 .catch(console.error)
 ```
 
-## `<SchoolSoft>.getAssignments(): Promise<Assignments>`
+## `<SchoolSoft>.getAssignments()`
 
 Gets the upcoming and old assignments from SchoolSoft.
 
@@ -124,7 +124,7 @@ school.getAssignments()
 .catch(console.error);
 ```
 
-## `<SchoolSoft>.getResults(): Promise<Results>`
+## `<SchoolSoft>.getResults()`
 
 Gets new and old assignment results from SchoolSoft.
 
@@ -144,7 +144,7 @@ school.getResults()
 .catch(console.error);
 ```
 
-## `<SchoolSoft>.getWeeklyPlanning(): Promise<WeeklyPlanning>`
+## `<SchoolSoft>.getWeeklyPlanning()`
 
 Gets the weekly planning for each subject which has one from SchoolSoft.
 
@@ -164,7 +164,7 @@ school.getWeeklyPlanning()
 .catch(console.error)
 ```
 
-## `<SchoolSoft>.close(): Promise<boolean>`
+## `<SchoolSoft>.close()`
 
 Closes the chromium instance.
 
@@ -186,9 +186,9 @@ school.close()
 
 # Private Methods
 
-Private methods which only the class can access.
+Private methods which only the class can access. All private methods are promises
 
-## `<SchoolSoft>.open(): Promise<boolean>`
+## `<SchoolSoft>.open()`
 
 Opens the chromium instance.
 
@@ -206,7 +206,7 @@ Returns `true` on success, returns `false` on failure.
 school.close();
 ```
 
-## `<SchoolSoft>.isLoggedIn(): Promise<boolean>`
+## `<SchoolSoft>.isLoggedIn()`
 
 Checks to see if the user has successfully logged in via the `<SchoolSoft>.login()` method.
 
@@ -226,7 +226,7 @@ school.isLoggedIn()
 .catch(console.error);
 ```
 
-## `<SchoolSoft>.fetchLunchMenu(): Promise<LunchMenu>`
+## `<SchoolSoft>.fetchLunchMenu()`
 
 Fetches the lunch menu from a page.
 
