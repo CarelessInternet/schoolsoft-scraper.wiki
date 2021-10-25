@@ -39,7 +39,7 @@ const school = new SchoolSoft('school');
 const school = new SchoolSoft('school', '/path/to/chromium-executable');
 ```
 
-## `<SchoolSoft>.login(username: string, password: string)`
+## `<SchoolSoft>.login(username, password)`
 
 Logs into SchoolSoft. This is required before fetching any data.
 
@@ -60,7 +60,7 @@ school.login('sample', 'text')
 .catch(console.error);
 ```
 
-## `<SchoolSoft>.getLunchMenu(week?: number)`
+## `<SchoolSoft>.getLunchMenu(week?)`
 
 Gets the lunch menu from SchoolSoft.
 
