@@ -1,6 +1,6 @@
 # Public Methods
 
-Public methods which anyone can access. ALl public methods are promises.
+Public methods which anyone can access. All public methods are promises.
 
 ## Initialization
 
@@ -186,7 +186,7 @@ school.close()
 
 # Private Methods
 
-Private methods which only the class can access. All private methods are promises
+Private methods which only the class can access. All private methods are promises.
 
 ## `<SchoolSoft>.open()`
 
