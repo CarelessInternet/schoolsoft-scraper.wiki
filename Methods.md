@@ -164,6 +164,26 @@ school.getWeeklyPlanning()
 .catch(console.error)
 ```
 
+## `<SchoolSoft>.logout()`
+
+Logs out of SchoolSoft.
+
+### Parameters
+
+None.
+
+### Response
+
+Returns `true` on successfully logging out, returns false or throws error on failure.
+
+### Examples
+
+```js
+school.logout()
+.then(bool => console.log('Logged out', bool))
+.catch(console.error)
+```
+
 ## `<SchoolSoft>.close()`
 
 Closes the chromium instance.
