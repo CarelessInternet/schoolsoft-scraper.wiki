@@ -2,9 +2,9 @@
 
 Public properties which anyone can access.
 
-## `<SchoolSoft>.school`
+## `<SchoolSoft>.baseURL`
 
-The name of the school. This can be found as the first part of the path, right after the first / when in SchoolSoft.
+The consistent part of the URL in combination with the `<SchoolSoft>.school` property. Looks something like this: `https://sms14.schoolsoft.se/school/jsp`.
 
 ### Type
 
@@ -12,9 +12,9 @@ The name of the school. This can be found as the first part of the path, right a
 * `static`: `false`
 * `readonly`: `false`
 
-## `<SchoolSoft>.baseURL`
+## `<SchoolSoft>.school`
 
-The consistent part of the URL in combination with the `<SchoolSoft>.school` property. Looks something like this: `https://sms14.schoolsoft.se/school/jsp`.
+The name of the school. This can be found as the first part of the path, right after the first / when in SchoolSoft.
 
 ### Type
 
