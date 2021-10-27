@@ -70,7 +70,7 @@ Gets the lunch menu from SchoolSoft.
 
 ### Response
 
-Returns the `LunchMenu` typedef on success, throws an error on failure.
+Returns the `LunchMenu` interface on success, throws an error on failure.
 
 ### Examples
 
@@ -94,7 +94,7 @@ None.
 
 ### Response
 
-Returns the `News` typedef on success, throws error on failure.
+Returns the `News` interface on success, throws error on failure.
 
 ### Examples
 
@@ -114,7 +114,7 @@ None.
 
 ### Response
 
-Returns the `Assignments` typedef on success, throws error on failure.
+Returns the `Assignments` interface on success, throws error on failure.
 
 ### Examples
 
@@ -134,7 +134,7 @@ None.
 
 ### Response
 
-Returns the `Results` typedef on success, throw error on failure.
+Returns the `Results` interface on success, throw error on failure.
 
 ### Examples
 
@@ -154,7 +154,7 @@ None.
 
 ### Response
 
-Returns the `WeeklyPlanning` typedef on success, throws error on failure.
+Returns the `WeeklyPlanning` interface on success, throws error on failure.
 
 ### Examples
 
@@ -256,7 +256,7 @@ None.
 
 ### Response
 
-Returns the `LunchMenu` typedef on success, throws error on failure.
+Returns the `LunchMenu` interface on success, throws error on failure.
 
 ### Examples
 
