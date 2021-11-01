@@ -10,7 +10,7 @@ The consistent part of the URL in combination with the `<SchoolSoft>.school` pro
 
 * `string`
 * `static`: `false`
-* `readonly`: `false`
+* `readonly`: `true`
 
 ## `<SchoolSoft>.school`
 
@@ -20,7 +20,7 @@ The name of the school. This can be found as the first part of the path, right a
 
 * `string`
 * `static`: `false`
-* `readonly`: `false`
+* `readonly`: `true`
 
 # Private Properties
 
