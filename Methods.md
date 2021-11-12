@@ -66,7 +66,7 @@ Gets the lunch menu from SchoolSoft.
 
 ### Parameters
 
-* `week? number`: Optionally include the week that you want to get the lunch menu for.
+* `week?: number`: Optionally include the week that you want to get the lunch menu for.
 
 ### Response
 
